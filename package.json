@@ -1,0 +1,14 @@
+{
+  "name": "zombie-siege-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "丧尸围城·冲出重围 联机服务器（零第三方依赖）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
